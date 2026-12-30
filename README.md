@@ -1,8 +1,8 @@
-<h2 align="left">Olá 👋! Meu nome é Igor Meireles.</h2>
- 
-<p align="lef">
-Gosto de transformar ideias em projetos. Trabalho com Python, JavaScript, HTML, CSS e SQL. Outros conhecimento em Api ,Excel,powerbi e analise de dados
-</p>
+<h2 data-importer="text" align="left">Hi 👋! My name is ... and I'm a ..., from ....</h2>
+
+###
+
+<img data-importer="image" align="right" height="150" src="https://i.imgflip.com/65efzo.gif"  />
 
 ###
 
